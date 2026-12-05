@@ -52,7 +52,7 @@ Use [omni-provider-template](https://github.com/glitchr-omnisense/omni-provider-
 
 ## Conventions
 
-- No framework component in `require`; every package runs in plain PHP (`BareTest`).
+- No framework component in the `require` of a family or a provider; each runs in plain PHP (`BareTest`). The bridges `omnibridge/*` are the packages that bring a framework, and the `omnipack/*` structures are Symfony bundles today.
 - Each README says what was verified against the live service, and what was not.
 - CI through the shared workflows of [glitchr-studio/ci](https://github.com/glitchr-studio/ci), pinned by commit.
 - Packages on [Packagist](https://packagist.org/?query=omni); each repository states its licence.
